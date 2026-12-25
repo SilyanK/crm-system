@@ -1,4 +1,4 @@
-# BPI-23Z — CRM-система
+# CRM System — CRM-система
 
 Учебный проект: CRM для автоматизации бизнес-процессов. Backend на Python/FastAPI, БД PostgreSQL, Redis, миграции Alembic, запуск через Docker Compose.
 
